@@ -15,7 +15,7 @@ This project aims to detect phishing attacks using a deep learning-based classif
 
 1. Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/phishing-deep-learning-classification.git
+    git clone https://github.com/alperenndemirbas/Phishing-Deep-Learning-Classification.git
     cd phishing-deep-learning-classification
     ```
 
